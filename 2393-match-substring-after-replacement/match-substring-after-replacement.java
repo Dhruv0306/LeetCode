@@ -14,7 +14,8 @@ class Solution {
             while (j < m && canMap[sub.charAt(j)][s.charAt(i + j)]) {
                 ++j;
             }
-            if (j == m) return true;
+            if (j == m)
+                return true;
         }
         return false;
     }
